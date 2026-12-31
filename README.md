@@ -42,7 +42,8 @@ SAP·더존·Baan 계열 ERP와 이카운트, 자체 ERP와 연동합니다. 더
 
 - SAP: 완성차사–SAP 자동 연동([자동차](automotive.md)), 설비 예방점검([소재·제지](materials.md))
 - 더존: 공장 부속 창고 WMS([기계·전기](machinery.md)), 위험물 창고 WMS([화학](chemical.md))
-- 자체 데이터베이스 없이 쓰던 ERP에 직접 연결: ERP 직결 창고 PDA([자동차](automotive.md)), 씰 공장 자재·완제품 창고([기계·전기](machinery.md)), 제지 공장 출하 WMS([소재·제지](materials.md))
+- 창고 자체 DB 없이 기존 ERP 연동: ERP 직결 창고 PDA([자동차](automotive.md)), 씰 공장 자재·완제품 창고([기계·전기](machinery.md))
+- 기존 ERP에 재고 원장을 두고 단말 작업 기록은 별도 저장: 제지 공장 출하 WMS([소재·제지](materials.md))
 
 ## 문의
 
