@@ -51,5 +51,5 @@ SAP·더존·Baan 계열 ERP와 이카운트, 자체 ERP와 연동합니다. 더
 
 - 홈페이지: https://simplysm.kr
 - 문의 양식: https://simplysm.kr/contact.html
-- 전화: 0507-1331-9956
+- 전화: 070-5275-5222
 - 메일: sales@simplysm.co.kr
