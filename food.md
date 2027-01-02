@@ -1,6 +1,6 @@
 # 식품 공장 MES·품질 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 김치 공장 MES
 
@@ -15,7 +15,7 @@
   - 재고·창고: 재고조회·조정, 양념창고 모니터링, 저온저장고 온도 수신
   - 주문·출고: 주문등록, 출고등록, 거래명세서·원산지증명서
 
-화면과 자세한 내용: https://simplysm.kr/references/kimchi-plant-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/kimchi-plant-mes/
 
 ## 공정별 실적을 남기는 절임·양념식품 MES
 
@@ -31,7 +31,7 @@
   - 위생·검사·설비: HACCP 등록, 금속검출검사, 설비 검/교정 성적서, 모바일 HACCP 등록
   - 출고: 출고등록, 모바일 출고
 
-화면과 자세한 내용: https://simplysm.kr/references/pickled-food-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/pickled-food-mes/
 
 ## 저울 연동 현장 POP 단말
 
@@ -46,7 +46,7 @@
   - MES 실적: MES 생산실적·계량 건별 기록
   - ERP 실적: ERP 주간생산실적 반영
 
-화면과 자세한 내용: https://simplysm.kr/references/scale-pop/
+화면과 자세한 내용: https://simplysm.co.kr/references/scale-pop/
 
 ## 시리얼 배합표 관리
 
@@ -61,7 +61,7 @@
   - 배합 확정: 배합표 확정, 마스터 변경 반영
   - 조회·발행: 배합표조회·버전 비교, 배합서 인쇄·XLSX
 
-화면과 자세한 내용: https://simplysm.kr/references/cereal-recipe-plm/
+화면과 자세한 내용: https://simplysm.co.kr/references/cereal-recipe-plm/
 
 ## 설비점검 전자화
 
@@ -76,7 +76,7 @@
   - 결함 발견·조치: Defect Handling
   - 교대 현황 확인: Dash Board(Now), Dash Board(Search)
 
-화면과 자세한 내용: https://simplysm.kr/references/equipment-check-paperless/
+화면과 자세한 내용: https://simplysm.co.kr/references/equipment-check-paperless/
 
 ## 김치 공정 상시 감시
 
@@ -91,7 +91,7 @@
   - 한계이탈 판정: 세척수조 이탈내역, 이탈내역 조회 및 처리, 품질허용범위 관리
   - 점검표·참고자료: CCP 점검표 PDF, 식중독 통계·기상 예보 수신
 
-화면과 자세한 내용: https://simplysm.kr/references/kimchi-process-monitoring/
+화면과 자세한 내용: https://simplysm.co.kr/references/kimchi-process-monitoring/
 
 ## 절임 배합·수율 시뮬레이터
 
@@ -104,4 +104,4 @@
   - 절임·김치 수율 계산: 절임배추 및 김치 생산관리 시뮬레이터
   - 수율 기록 조회: 수율 이력 조회
 
-화면과 자세한 내용: https://simplysm.kr/references/brining-yield-simulator/
+화면과 자세한 내용: https://simplysm.co.kr/references/brining-yield-simulator/

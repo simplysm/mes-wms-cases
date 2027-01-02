@@ -1,6 +1,6 @@
 # 기계·전기 공장 MES·WMS 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 계측기 공장 수주·생산 통합
 
@@ -15,7 +15,7 @@
   - 완제품 조립: 스캐너 연결 PC 생산등록(스캔), 자재투입, 공정검사·최종성능검사
   - 호선별 출고: 출고지시·출고, LOT 추적
 
-화면과 자세한 내용: https://simplysm.kr/references/instrument-plant-order-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/instrument-plant-order-mes/
 
 ## 공장 부속 창고 WMS
 
@@ -31,7 +31,7 @@
   - 출고·반품: 출고반품 조회, ERP 출고 전표 대조
   - 재고전환: 재고전환, ERP 재고조정 등록
 
-화면과 자세한 내용: https://simplysm.kr/references/heater-plant-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/heater-plant-wms/
 
 ## 씰 공장 자재·완제품 창고
 
@@ -46,7 +46,7 @@
   - 생산입고·제품출고: 생산입고, 제품출고·포장조회
   - 재고실사: 재고실사
 
-화면과 자세한 내용: https://simplysm.kr/references/seal-plant-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/seal-plant-wms/
 
 ## 해외공장 라벨 발행 관리
 
@@ -60,4 +60,4 @@
   - 공장 라벨 출력: 공장 출력 프로그램(중국어), ZPL 라벨 프린터 출력
   - 의뢰 통제: 취소·복구·강제완료, XLSX 내려받기
 
-화면과 자세한 내용: https://simplysm.kr/references/overseas-plant-label-control/
+화면과 자세한 내용: https://simplysm.co.kr/references/overseas-plant-label-control/

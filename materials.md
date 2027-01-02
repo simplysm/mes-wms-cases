@@ -1,6 +1,6 @@
 # 필름·전선·제지·소재 공장 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 필름 공장 통합 MES
 
@@ -16,7 +16,7 @@
   - 포장·출하: 포장관리, PDA 제품출하(계획), Lot 이력조회
   - 마감·수금: 월 시스템 마감, 수금현황
 
-화면과 자세한 내용: https://simplysm.kr/references/film-plant-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/film-plant-mes/
 
 ## 전선 압출 공장 MES
 
@@ -31,7 +31,7 @@
   - 품질검사: 수입·공정·최종검사, 불량 이력 관리
   - 설비 관리: 설비 이력·가동률, 설비 모니터링
 
-화면과 자세한 내용: https://simplysm.kr/references/cable-extrusion-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/cable-extrusion-mes/
 
 ## 제지 공장 출하 WMS
 
@@ -45,7 +45,7 @@
   - 롤 상차·출하: 롤 바코드 출하 스캔(내수·수출·이관), ERP 출하실적 등록, 거래명세서·검사성적서 인쇄
   - 출하 현황 확인: 단말별 출하 현황판
 
-화면과 자세한 내용: https://simplysm.kr/references/paper-mill-shipping-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/paper-mill-shipping-wms/
 
 ## 라인 품질검사 디지털화
 
@@ -60,7 +60,7 @@
   - 점검값 업로드: eSQM 서버 결과 업로드
   - 점검결과 확인: 점검결과 조회
 
-화면과 자세한 내용: https://simplysm.kr/references/line-inspection-digital/
+화면과 자세한 내용: https://simplysm.co.kr/references/line-inspection-digital/
 
 ## 설비 예방점검
 
@@ -76,4 +76,4 @@ SAP 로 운영하는 설비 예방보전(PM) 작업지시를 통신망 없는 �
   - 결과 회수: 결과파일 생성, PDA -> Order Import
   - SAP 회신: Data Upload -> Server, 측정·실적·TECO 상태 회신
 
-화면과 자세한 내용: https://simplysm.kr/references/equipment-preventive-inspection/
+화면과 자세한 내용: https://simplysm.co.kr/references/equipment-preventive-inspection/

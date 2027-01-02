@@ -1,6 +1,6 @@
 # 공공·연구기관 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 교육 참가자 QR 관리
 
@@ -13,7 +13,7 @@
   - 손목밴드 발행: 라벨 발행 키오스크, ZPL 라벨 프린터 출력
   - 현장 통과 확인: QR 확인 PDA
 
-화면과 자세한 내용: https://simplysm.kr/references/event-attendee-qr/
+화면과 자세한 내용: https://simplysm.co.kr/references/event-attendee-qr/
 
 ## 표준 전문 진단도구
 
@@ -27,7 +27,7 @@
   - 진단 실행: 진단 실행
   - 결과 회신: 오류 분류·줄 번호 표시, 진단결과 내려받기
 
-화면과 자세한 내용: https://simplysm.kr/references/standard-message-diagnostic/
+화면과 자세한 내용: https://simplysm.co.kr/references/standard-message-diagnostic/
 
 ## 표준 연계 보조도구
 
@@ -41,7 +41,7 @@
   - 송수신 이력 확인: 송수신 이력
   - 서버 명령 실행: 처리
 
-화면과 자세한 내용: https://simplysm.kr/references/standard-link-helper/
+화면과 자세한 내용: https://simplysm.co.kr/references/standard-link-helper/
 
 ## 현장 지식 전수 플랫폼
 
@@ -58,4 +58,4 @@
   - 서술형 채점: 채점 진행, AI 모범답안 후보 수신
   - 진단 결과: 속성별 진단 결과
 
-화면과 자세한 내용: https://simplysm.kr/references/field-knowledge-platform/
+화면과 자세한 내용: https://simplysm.co.kr/references/field-knowledge-platform/

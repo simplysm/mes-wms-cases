@@ -1,6 +1,6 @@
 # 전자·반도체 MES·WMS·라벨 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## PC 제조 공장 MES
 
@@ -16,7 +16,7 @@
   - 팔레트·출하: 팔레트구성·제품출하, 출하등록
   - 반품·DOA·해체: DOA접수·DOA처리, 제품해체
 
-화면과 자세한 내용: https://simplysm.kr/references/pc-assembly-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/pc-assembly-mes/
 
 ## 생산부터 영업까지 전사 시스템
 
@@ -31,7 +31,7 @@
   - 제조 LOT 출고: 제조LOT 관리·출고지시, PDA 출고등록
   - 자사몰 판매·A/S: 제품출고(송장업로드), A/S 현황, 필터 교체 알림톡
 
-화면과 자세한 내용: https://simplysm.kr/references/appliance-parts-enterprise/
+화면과 자세한 내용: https://simplysm.co.kr/references/appliance-parts-enterprise/
 
 ## 반도체 소재 창고 WMS
 
@@ -47,7 +47,7 @@
   - 구간별 재고: 통합 재고 현황표
   - 샘플·수입신고: 무상샘플 PO 발행, 수입신고 비교
 
-화면과 자세한 내용: https://simplysm.kr/references/semiconductor-material-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/semiconductor-material-wms/
 
 ## 부품 유통 창고·영업 통합
 
@@ -63,7 +63,7 @@
   - 박스 재고: 박스분할지시, 재고 실사 PDA
   - 출고: 출고지시, 라벨·서류 출력, 출고 PDA
 
-화면과 자세한 내용: https://simplysm.kr/references/parts-distribution-wms-sales/
+화면과 자세한 내용: https://simplysm.co.kr/references/parts-distribution-wms-sales/
 
 ## 전선 공정 전광판
 
@@ -79,7 +79,7 @@
   - 교대 집계: 대시보드, MES 계획·실적 조회
   - 주간 진도 점검: 주간 진도율
 
-화면과 자세한 내용: https://simplysm.kr/references/cable-line-signboard/
+화면과 자세한 내용: https://simplysm.co.kr/references/cable-line-signboard/
 
 ## 반도체 포장 단계별 라벨
 
@@ -94,7 +94,7 @@
   - 외박스 출하: 4차라벨(외박스) 출력
   - 출력내역·정정: 단계별 출력내역(재인쇄·삭제)
 
-화면과 자세한 내용: https://simplysm.kr/references/semiconductor-packaging-label/
+화면과 자세한 내용: https://simplysm.co.kr/references/semiconductor-packaging-label/
 
 ## 반도체 약품 영업계획·매출분석
 
@@ -109,7 +109,7 @@
   - 단가 분석: 단가 분석 레포트
   - 매출 계획: 제품 Forecast·Budget/Actual, 제품 통합 BFA 레포트
 
-화면과 자세한 내용: https://simplysm.kr/references/chemical-sales-planning/
+화면과 자세한 내용: https://simplysm.co.kr/references/chemical-sales-planning/
 
 ## 약품 수요예측·예산 정산
 
@@ -125,4 +125,4 @@
   - 예산·실적 등록: 제품 Budget/Actual 업로드
   - 회계연도 보고: 제품 통합 BFA 레포트
 
-화면과 자세한 내용: https://simplysm.kr/references/chemical-demand-forecast/
+화면과 자세한 내용: https://simplysm.co.kr/references/chemical-demand-forecast/

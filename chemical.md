@@ -1,6 +1,6 @@
 # 화학 공장·MSDS·위험물 창고 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 화학 원료 공장 생산 바코드
 
@@ -15,7 +15,7 @@
   - 재고·사업장 이동: 재고조회, 창고이동 관리
   - 출하·반품: 출고조회·반품조회, 출하 라벨(ZPL·엑셀 서식), ERP 출고·반품 전표
 
-화면과 자세한 내용: https://simplysm.kr/references/chemical-plant-barcode/
+화면과 자세한 내용: https://simplysm.co.kr/references/chemical-plant-barcode/
 
 ## 위험물 창고 WMS
 
@@ -29,7 +29,7 @@
   - LOT 변경·재고 이동: LOT변경 지시·신규 LOT 박스라벨 출력, PDA LOT변경·재고이동·박스재구성
   - 재고 대사·보고: 재고현황(비교)·과거 재고조회, 유독물질 관리대장 3종, 재고·발주 CSV 파일서버 반출
 
-화면과 자세한 내용: https://simplysm.kr/references/hazmat-warehouse-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/hazmat-warehouse-wms/
 
 ## 수출입 환율 대시보드
 
@@ -42,7 +42,7 @@
   - 전일 환율 게시: 경제지표 환율표·현지시각
   - 장기 흐름 확인: 통화별 환율 추이 차트
 
-화면과 자세한 내용: https://simplysm.kr/references/exchange-rate-dashboard/
+화면과 자세한 내용: https://simplysm.co.kr/references/exchange-rate-dashboard/
 
 ## MSDS 작성·관리 플랫폼
 
@@ -58,7 +58,7 @@
   - 양식·경고표지 출력: 6개국 양식 출력, 경고표지
   - 개정 관리: 문서 전·후 변경이력
 
-화면과 자세한 내용: https://simplysm.kr/references/msds-platform/
+화면과 자세한 내용: https://simplysm.co.kr/references/msds-platform/
 
 ## 혼합물 유해성 자동 분류
 
@@ -71,7 +71,7 @@
   - 자재·구성성분 등록: 혼합물질 문서관리
   - GHS 분류·제출: 혼합물 GHS 자동분류, 분류 결과 엑셀 내보내기
 
-화면과 자세한 내용: https://simplysm.kr/references/mixture-ghs-classifier/
+화면과 자세한 내용: https://simplysm.co.kr/references/mixture-ghs-classifier/
 
 ## 혼합물 분류·경고표지 작성
 
@@ -85,7 +85,7 @@
   - 혼합물 분류: 2. 혼합물 유해성분류
   - 경고표지 출력: 3. 경고표지(라벨링) 출력, 4. 공급자정보
 
-화면과 자세한 내용: https://simplysm.kr/references/ghs-label-authoring/
+화면과 자세한 내용: https://simplysm.co.kr/references/ghs-label-authoring/
 
 ## 경고표지 원클릭 출력
 
@@ -98,4 +98,4 @@
   - 혼합물 분류: 2. 혼합물 유해성분류
   - 경고표지 출력: 3. 경고표지(라벨링) 출력
 
-화면과 자세한 내용: https://simplysm.kr/references/ghs-label-oneclick/
+화면과 자세한 내용: https://simplysm.co.kr/references/ghs-label-oneclick/

@@ -1,6 +1,6 @@
 # 제조 현장 공통 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 포장 라인 라벨 자동 발행
 
@@ -13,4 +13,4 @@
   - 소·중포장 스캔: 스캔 및 출력 화면, 컨베이어 스캐너 TCP 수신
   - 박스 라벨 발행: ZPL 라벨 프린터 출력, 이력조회·엑셀 내려받기
 
-화면과 자세한 내용: https://simplysm.kr/references/packing-line-auto-label/
+화면과 자세한 내용: https://simplysm.co.kr/references/packing-line-auto-label/

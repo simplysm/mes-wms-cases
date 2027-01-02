@@ -1,6 +1,6 @@
 # 물류창고·유통·서비스 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 롤 분할 창고관리
 
@@ -15,7 +15,7 @@
   - 이동·수량 조정: 재고이동·재고조정, 이동내역조회·조정내역조회
   - 화주 확정·알림: 입/출현황 확정처리, 입출고 알림 메일
 
-화면과 자세한 내용: https://simplysm.kr/references/roll-splitting-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/roll-splitting-wms/
 
 ## 산지 유통센터 팔레트 관리
 
@@ -29,7 +29,7 @@
   - 팔레트 입고: 팔레트 입고 스캔, 단말 환경설정, 기존 DB 입출고 처리 호출
   - 출고·폐기·생산 투입: 팔레트 출고, 팔레트 폐기, 생산 투입
 
-화면과 자세한 내용: https://simplysm.kr/references/apc-pallet-tracking/
+화면과 자세한 내용: https://simplysm.co.kr/references/apc-pallet-tracking/
 
 ## 점포 재고조사 PDA
 
@@ -45,7 +45,7 @@
   - 등록·통합: 등록(조사파일 송신), 재고조사 수집기(점포 통합·엑셀)
   - 확인: 확인(조사건수·상품별 조회)
 
-화면과 자세한 내용: https://simplysm.kr/references/store-stocktaking-pda/
+화면과 자세한 내용: https://simplysm.co.kr/references/store-stocktaking-pda/
 
 ## 토사운반 현장 단말
 
@@ -59,7 +59,7 @@
   - 금일누계: 금일누계
   - 운반일보: 운반일보 엑셀 생성
 
-화면과 자세한 내용: https://simplysm.kr/references/earth-hauling-terminal/
+화면과 자세한 내용: https://simplysm.co.kr/references/earth-hauling-terminal/
 
 ## 휴대형 결제 단말
 
@@ -74,7 +74,7 @@
   - 조회·취소: 조회/취소
   - 마감 집계: 집계내역
 
-화면과 자세한 내용: https://simplysm.kr/references/mobile-payment-terminal/
+화면과 자세한 내용: https://simplysm.co.kr/references/mobile-payment-terminal/
 
 ## 구독 고객관리(CRM)
 
@@ -90,4 +90,4 @@
   - 환불·재신청: 환불 신청·결제이력
   - 매출 집계: 매출정보·매출현황
 
-화면과 자세한 내용: https://simplysm.kr/references/subscription-crm/
+화면과 자세한 내용: https://simplysm.co.kr/references/subscription-crm/

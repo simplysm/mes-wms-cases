@@ -1,6 +1,6 @@
 # 자동차 부품 MES·WMS·SAP 연동 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 사출·도장 공장 통합 MES
 
@@ -16,7 +16,7 @@
   - 품질·불량: SPC 시스템, SPC 통합현황, 불량관리
   - 출고·출하: 출고·출하 등록, PDA 포장·출하
 
-화면과 자세한 내용: https://simplysm.kr/references/injection-painting-mes/
+화면과 자세한 내용: https://simplysm.co.kr/references/injection-painting-mes/
 
 ## ERP 직결 창고 PDA
 
@@ -31,7 +31,7 @@
   - 재고실사: 재고조사(차수별), ERP 실사 결과 등록
   - 태그 라벨 발행: 출고·박스·LOCATION TAG 발행 프로그램, ERP 발행 상태 갱신
 
-화면과 자세한 내용: https://simplysm.kr/references/erp-direct-warehouse-pda/
+화면과 자세한 내용: https://simplysm.co.kr/references/erp-direct-warehouse-pda/
 
 ## 부품 도매 창고관리
 
@@ -46,7 +46,7 @@
   - 거래명세서: (월)거래명세서·메일 발송
   - 재고 관리: 창고이동 보내기·받기, 로케이션 실사 스캔, 기간별 재고·마감재고 조회
 
-화면과 자세한 내용: https://simplysm.kr/references/parts-wholesale-wms/
+화면과 자세한 내용: https://simplysm.co.kr/references/parts-wholesale-wms/
 
 ## 완성차 공장 자재 반출입
 
@@ -61,7 +61,7 @@
   - 미등록 자재 등록: 자재 등록
   - 재고실사: 재고현황(실사 자료 업로드), 실사자료 비교
 
-화면과 자세한 내용: https://simplysm.kr/references/auto-plant-material-inout/
+화면과 자세한 내용: https://simplysm.co.kr/references/auto-plant-material-inout/
 
 ## 작업장별 실시간 재고 POP
 
@@ -76,7 +76,7 @@
   - 재고조정·실사: WC 재고현황(조정·실사 업로드), WC 재고변동이력
   - 입출고 내역: WC 일별 입출고 내역
 
-화면과 자세한 내용: https://simplysm.kr/references/workcenter-stock-pop/
+화면과 자세한 내용: https://simplysm.co.kr/references/workcenter-stock-pop/
 
 ## 완성차사–SAP 자동 연동
 
@@ -93,4 +93,4 @@
   - 재고 관리·회신: 작업장 입출고 POP, 완성차사 재고 회신 파일, 업체별 재고 메일
   - 확정 실적·정산 대사: 고객실적 Validation, 세금계산서·GL 대사
 
-화면과 자세한 내용: https://simplysm.kr/references/automaker-sap-sync/
+화면과 자세한 내용: https://simplysm.co.kr/references/automaker-sap-sync/

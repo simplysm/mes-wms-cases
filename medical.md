@@ -1,6 +1,6 @@
 # 의료기기 UDI·의료·제약 시스템 구축사례
 
-[심플리즘](https://simplysm.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
+[심플리즘](https://simplysm.co.kr)이 구축한 시스템입니다. [전체 업종 보기](README.md)
 
 ## 거래처 조회 PDA
 
@@ -13,7 +13,7 @@
   - 바코드 스캔·조회: 거래처 조회 PDA
   - 결과 알림: 색 표시와 성공·실패음
 
-화면과 자세한 내용: https://simplysm.kr/references/customer-lookup-pda/
+화면과 자세한 내용: https://simplysm.co.kr/references/customer-lookup-pda/
 
 ## 검사영상 녹화·전달 스테이션
 
@@ -27,7 +27,7 @@
   - 환자 전달: 매체저장(CD·USB), 서버 업로드(클라우드·FTP)
   - 영상 열람: 환자 휴대폰 웹 열람, 병원 뷰어·PC 웹 재생
 
-화면과 자세한 내용: https://simplysm.kr/references/exam-video-station/
+화면과 자세한 내용: https://simplysm.co.kr/references/exam-video-station/
 
 ## 의료기기 UDI 추적관리
 
@@ -44,4 +44,4 @@
   - 출고·반품·폐기: 출고지시·출고내역, PDA 출고 스캔, 반품·폐기내역
   - 공급내역 보고: 공급보고내역, 식약처 공급내역 보고
 
-화면과 자세한 내용: https://simplysm.kr/references/medical-device-udi/
+화면과 자세한 내용: https://simplysm.co.kr/references/medical-device-udi/
